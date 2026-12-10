@@ -16,7 +16,7 @@ The repository also includes data-generation scripts for all simulation configur
 
 The computational methods are implemented in Python. The following Python libraries are required:
 
-- NumPy
+- NumPy 
 - PyTorch
 - SciPy
 - scikit-learn

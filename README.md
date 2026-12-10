@@ -66,8 +66,9 @@ https://bioconductor.org/packages/breastCancerMAINZ/
 The description of the dataset and the corresponding analysis are provided in the manuscript.
 
 
+## 6. License
 
-## 7. License
+This repository is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
 
-[Insert the agreed-upon software license.]
 
